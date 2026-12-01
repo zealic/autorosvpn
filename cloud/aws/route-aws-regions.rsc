@@ -5636,6 +5636,7 @@ add address=13.166.0.0/15 disabled=no list=route-aws@us
 add address=13.184.0.0/13 disabled=no list=route-aws@us
 add address=13.184.38.0/26 disabled=no list=route-aws@us
 add address=13.184.86.0/23 disabled=no list=route-aws@us
+add address=13.185.168.0/23 disabled=no list=route-aws@us
 add address=13.216.0.0/13 disabled=no list=route-aws@us
 add address=13.217.8.0/23 disabled=no list=route-aws@us
 add address=13.217.76.0/23 disabled=no list=route-aws@us

@@ -1588,6 +1588,7 @@ add address=13.184.0.0/13 disabled=no list=route-aws
 add address=13.184.0.0/13 disabled=no list=route-aws
 add address=13.184.38.0/26 disabled=no list=route-aws
 add address=13.184.86.0/23 disabled=no list=route-aws
+add address=13.185.168.0/23 disabled=no list=route-aws
 add address=13.192.0.0/16 disabled=no list=route-aws
 add address=13.192.0.0/16 disabled=no list=route-aws
 add address=13.193.0.0/16 disabled=no list=route-aws
