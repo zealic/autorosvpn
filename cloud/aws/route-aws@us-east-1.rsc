@@ -378,6 +378,8 @@ add address=32.200.0.0/13 disabled=no list=route-aws@us-east-1
 add address=32.201.88.0/23 disabled=no list=route-aws@us-east-1
 add address=32.201.196.0/23 disabled=no list=route-aws@us-east-1
 add address=32.202.228.0/22 disabled=no list=route-aws@us-east-1
+add address=32.202.232.0/23 disabled=no list=route-aws@us-east-1
+add address=32.202.234.0/23 disabled=no list=route-aws@us-east-1
 add address=34.192.0.0/12 disabled=no list=route-aws@us-east-1
 add address=34.195.252.0/24 disabled=no list=route-aws@us-east-1
 add address=34.224.0.0/12 disabled=no list=route-aws@us-east-1
