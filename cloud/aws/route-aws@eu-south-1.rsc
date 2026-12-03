@@ -54,6 +54,7 @@ add address=16.22.152.0/22 disabled=no list=route-aws@eu-south-1
 add address=16.22.202.0/23 disabled=no list=route-aws@eu-south-1
 add address=16.23.0.0/16 disabled=no list=route-aws@eu-south-1
 add address=18.99.208.0/20 disabled=no list=route-aws@eu-south-1
+add address=18.99.212.0/25 disabled=no list=route-aws@eu-south-1
 add address=18.102.0.0/16 disabled=no list=route-aws@eu-south-1
 add address=18.102.2.0/23 disabled=no list=route-aws@eu-south-1
 add address=18.102.158.64/26 disabled=no list=route-aws@eu-south-1

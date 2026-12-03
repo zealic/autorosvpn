@@ -23,6 +23,7 @@ add address=16.164.136.0/25 disabled=no list=route-aws@il-central
 add address=16.164.160.0/22 disabled=no list=route-aws@il-central
 add address=16.165.0.0/16 disabled=no list=route-aws@il-central
 add address=18.96.160.0/19 disabled=no list=route-aws@il-central
+add address=18.96.161.128/25 disabled=no list=route-aws@il-central
 add address=35.48.0.0/15 disabled=no list=route-aws@il-central
 add address=35.54.60.0/24 disabled=no list=route-aws@il-central
 add address=35.71.122.0/24 disabled=no list=route-aws@il-central

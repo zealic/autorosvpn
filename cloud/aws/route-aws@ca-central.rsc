@@ -84,6 +84,7 @@ add address=16.54.0.0/15 disabled=no list=route-aws@ca-central
 add address=16.54.170.0/23 disabled=no list=route-aws@ca-central
 add address=18.99.0.0/19 disabled=no list=route-aws@ca-central
 add address=18.99.4.128/25 disabled=no list=route-aws@ca-central
+add address=18.99.9.128/25 disabled=no list=route-aws@ca-central
 add address=23.254.40.0/23 disabled=no list=route-aws@ca-central
 add address=35.54.53.0/24 disabled=no list=route-aws@ca-central
 add address=35.71.119.0/24 disabled=no list=route-aws@ca-central

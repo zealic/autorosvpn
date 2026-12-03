@@ -114,6 +114,7 @@ add address=16.156.0.0/15 disabled=no list=route-aws@ap-southeast-1
 add address=16.158.0.0/15 disabled=no list=route-aws@ap-southeast-1
 add address=16.214.36.0/22 disabled=no list=route-aws@ap-southeast-1
 add address=18.99.32.0/19 disabled=no list=route-aws@ap-southeast-1
+add address=18.99.32.128/25 disabled=no list=route-aws@ap-southeast-1
 add address=18.136.0.0/16 disabled=no list=route-aws@ap-southeast-1
 add address=18.136.1.192/27 disabled=no list=route-aws@ap-southeast-1
 add address=18.136.1.224/27 disabled=no list=route-aws@ap-southeast-1

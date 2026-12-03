@@ -6,6 +6,7 @@ add address=3.5.202.0/23 disabled=no list=route-aws@af-south
 add address=3.5.228.0/22 disabled=no list=route-aws@af-south
 add address=3.33.0.0/24 disabled=no list=route-aws@af-south
 add address=3.43.128.0/18 disabled=no list=route-aws@af-south
+add address=3.43.131.0/25 disabled=no list=route-aws@af-south
 add address=13.244.0.0/15 disabled=no list=route-aws@af-south
 add address=13.244.33.0/26 disabled=no list=route-aws@af-south
 add address=13.244.33.64/26 disabled=no list=route-aws@af-south
@@ -117,6 +118,7 @@ add address=3.5.196.0/22 disabled=no list=route-aws@ap-east
 add address=3.5.214.0/23 disabled=no list=route-aws@ap-east
 add address=3.5.236.0/22 disabled=no list=route-aws@ap-east
 add address=3.45.0.0/18 disabled=no list=route-aws@ap-east
+add address=3.45.4.0/25 disabled=no list=route-aws@ap-east
 add address=5.60.0.0/20 disabled=no list=route-aws@ap-east
 add address=13.248.32.0/20 disabled=no list=route-aws@ap-east
 add address=13.248.48.0/21 disabled=no list=route-aws@ap-east
@@ -331,7 +333,9 @@ add address=3.39.113.0/24 disabled=no list=route-aws@ap-northeast
 add address=3.39.114.0/23 disabled=no list=route-aws@ap-northeast
 add address=3.39.116.0/26 disabled=no list=route-aws@ap-northeast
 add address=3.43.0.0/18 disabled=no list=route-aws@ap-northeast
+add address=3.43.10.128/25 disabled=no list=route-aws@ap-northeast
 add address=3.44.128.0/18 disabled=no list=route-aws@ap-northeast
+add address=3.44.158.128/25 disabled=no list=route-aws@ap-northeast
 add address=3.112.0.0/14 disabled=no list=route-aws@ap-northeast
 add address=3.112.23.0/29 disabled=no list=route-aws@ap-northeast
 add address=3.112.64.0/23 disabled=no list=route-aws@ap-northeast
@@ -531,6 +535,7 @@ add address=16.214.32.0/22 disabled=no list=route-aws@ap-northeast
 add address=16.214.52.0/22 disabled=no list=route-aws@ap-northeast
 add address=18.96.16.0/20 disabled=no list=route-aws@ap-northeast
 add address=18.96.17.0/25 disabled=no list=route-aws@ap-northeast
+add address=18.96.19.0/25 disabled=no list=route-aws@ap-northeast
 add address=18.98.128.0/19 disabled=no list=route-aws@ap-northeast
 add address=18.98.132.128/25 disabled=no list=route-aws@ap-northeast
 add address=18.99.64.0/19 disabled=no list=route-aws@ap-northeast
@@ -1030,7 +1035,9 @@ add address=18.61.132.248/29 disabled=no list=route-aws@ap-south
 add address=18.61.189.0/24 disabled=no list=route-aws@ap-south
 add address=18.96.224.0/19 disabled=no list=route-aws@ap-south
 add address=18.96.231.0/25 disabled=no list=route-aws@ap-south
+add address=18.96.235.128/25 disabled=no list=route-aws@ap-south
 add address=18.99.160.0/20 disabled=no list=route-aws@ap-south
+add address=18.99.164.0/25 disabled=no list=route-aws@ap-south
 add address=31.220.235.0/24 disabled=no list=route-aws@ap-south
 add address=35.34.98.0/24 disabled=no list=route-aws@ap-south
 add address=35.50.231.0/24 disabled=no list=route-aws@ap-south
@@ -1295,6 +1302,7 @@ add address=3.107.44.0/25 disabled=no list=route-aws@ap-southeast
 add address=3.107.44.128/25 disabled=no list=route-aws@ap-southeast
 add address=3.107.82.24/29 disabled=no list=route-aws@ap-southeast
 add address=5.60.32.0/20 disabled=no list=route-aws@ap-southeast
+add address=5.60.33.128/25 disabled=no list=route-aws@ap-southeast
 add address=13.54.0.0/15 disabled=no list=route-aws@ap-southeast
 add address=13.54.63.128/26 disabled=no list=route-aws@ap-southeast
 add address=13.55.255.216/29 disabled=no list=route-aws@ap-southeast
@@ -1524,12 +1532,18 @@ add address=16.178.8.0/22 disabled=no list=route-aws@ap-southeast
 add address=16.214.36.0/22 disabled=no list=route-aws@ap-southeast
 add address=16.214.40.0/22 disabled=no list=route-aws@ap-southeast
 add address=18.97.64.0/20 disabled=no list=route-aws@ap-southeast
+add address=18.97.65.128/25 disabled=no list=route-aws@ap-southeast
 add address=18.97.80.0/20 disabled=no list=route-aws@ap-southeast
+add address=18.97.82.128/25 disabled=no list=route-aws@ap-southeast
 add address=18.98.96.0/19 disabled=no list=route-aws@ap-southeast
+add address=18.98.101.128/25 disabled=no list=route-aws@ap-southeast
 add address=18.98.192.0/19 disabled=no list=route-aws@ap-southeast
+add address=18.98.207.0/25 disabled=no list=route-aws@ap-southeast
 add address=18.99.32.0/19 disabled=no list=route-aws@ap-southeast
+add address=18.99.32.128/25 disabled=no list=route-aws@ap-southeast
 add address=18.99.192.0/20 disabled=no list=route-aws@ap-southeast
 add address=18.99.193.0/25 disabled=no list=route-aws@ap-southeast
+add address=18.99.194.128/25 disabled=no list=route-aws@ap-southeast
 add address=18.136.0.0/16 disabled=no list=route-aws@ap-southeast
 add address=18.136.1.192/27 disabled=no list=route-aws@ap-southeast
 add address=18.136.1.224/27 disabled=no list=route-aws@ap-southeast
@@ -2107,6 +2121,7 @@ add address=16.54.0.0/15 disabled=no list=route-aws@ca-central
 add address=16.54.170.0/23 disabled=no list=route-aws@ca-central
 add address=18.99.0.0/19 disabled=no list=route-aws@ca-central
 add address=18.99.4.128/25 disabled=no list=route-aws@ca-central
+add address=18.99.9.128/25 disabled=no list=route-aws@ca-central
 add address=23.254.40.0/23 disabled=no list=route-aws@ca-central
 add address=35.54.53.0/24 disabled=no list=route-aws@ca-central
 add address=35.71.119.0/24 disabled=no list=route-aws@ca-central
@@ -2462,6 +2477,7 @@ add address=3.5.120.0/22 disabled=no list=route-aws@eu-central
 add address=3.5.134.0/23 disabled=no list=route-aws@eu-central
 add address=3.5.136.0/22 disabled=no list=route-aws@eu-central
 add address=3.40.0.0/17 disabled=no list=route-aws@eu-central
+add address=3.40.10.128/25 disabled=no list=route-aws@eu-central
 add address=3.64.0.0/12 disabled=no list=route-aws@eu-central
 add address=3.64.1.0/26 disabled=no list=route-aws@eu-central
 add address=3.64.1.64/26 disabled=no list=route-aws@eu-central
@@ -2696,6 +2712,7 @@ add address=18.89.0.0/18 disabled=no list=route-aws@eu-central
 add address=18.96.32.0/19 disabled=no list=route-aws@eu-central
 add address=18.96.39.128/25 disabled=no list=route-aws@eu-central
 add address=18.98.224.0/19 disabled=no list=route-aws@eu-central
+add address=18.98.226.128/25 disabled=no list=route-aws@eu-central
 add address=18.153.0.0/16 disabled=no list=route-aws@eu-central
 add address=18.153.40.0/22 disabled=no list=route-aws@eu-central
 add address=18.153.115.128/26 disabled=no list=route-aws@eu-central
@@ -3051,6 +3068,7 @@ add address=16.198.0.0/16 disabled=no list=route-aws@eu-north
 add address=16.199.0.0/16 disabled=no list=route-aws@eu-north
 add address=18.99.96.0/20 disabled=no list=route-aws@eu-north
 add address=18.99.100.128/25 disabled=no list=route-aws@eu-north
+add address=18.99.103.128/25 disabled=no list=route-aws@eu-north
 add address=35.55.40.0/24 disabled=no list=route-aws@eu-north
 add address=35.55.41.0/24 disabled=no list=route-aws@eu-north
 add address=35.55.42.0/24 disabled=no list=route-aws@eu-north
@@ -3182,7 +3200,9 @@ add address=16.23.0.0/16 disabled=no list=route-aws@eu-south
 add address=16.214.24.0/22 disabled=no list=route-aws@eu-south
 add address=18.96.192.0/19 disabled=no list=route-aws@eu-south
 add address=18.96.194.0/25 disabled=no list=route-aws@eu-south
+add address=18.96.197.0/25 disabled=no list=route-aws@eu-south
 add address=18.99.208.0/20 disabled=no list=route-aws@eu-south
+add address=18.99.212.0/25 disabled=no list=route-aws@eu-south
 add address=18.100.0.0/15 disabled=no list=route-aws@eu-south
 add address=18.100.64.128/26 disabled=no list=route-aws@eu-south
 add address=18.100.64.192/26 disabled=no list=route-aws@eu-south
@@ -3477,7 +3497,9 @@ add address=3.10.201.192/26 disabled=no list=route-aws@eu-west
 add address=3.11.53.0/24 disabled=no list=route-aws@eu-west
 add address=3.33.1.0/24 disabled=no list=route-aws@eu-west
 add address=3.40.128.0/17 disabled=no list=route-aws@eu-west
+add address=3.40.146.128/25 disabled=no list=route-aws@eu-west
 add address=3.41.0.0/17 disabled=no list=route-aws@eu-west
+add address=3.41.22.0/25 disabled=no list=route-aws@eu-west
 add address=3.248.0.0/13 disabled=no list=route-aws@eu-west
 add address=3.248.176.0/22 disabled=no list=route-aws@eu-west
 add address=3.248.180.40/29 disabled=no list=route-aws@eu-west
@@ -3707,6 +3729,7 @@ add address=18.97.192.0/18 disabled=no list=route-aws@eu-west
 add address=18.97.198.128/25 disabled=no list=route-aws@eu-west
 add address=18.98.64.0/19 disabled=no list=route-aws@eu-west
 add address=18.98.66.128/25 disabled=no list=route-aws@eu-west
+add address=18.98.68.128/25 disabled=no list=route-aws@eu-west
 add address=18.98.160.0/19 disabled=no list=route-aws@eu-west
 add address=18.98.164.0/25 disabled=no list=route-aws@eu-west
 add address=18.130.0.0/16 disabled=no list=route-aws@eu-west
@@ -4685,6 +4708,7 @@ add address=16.164.136.0/25 disabled=no list=route-aws@il-central
 add address=16.164.160.0/22 disabled=no list=route-aws@il-central
 add address=16.165.0.0/16 disabled=no list=route-aws@il-central
 add address=18.96.160.0/19 disabled=no list=route-aws@il-central
+add address=18.96.161.128/25 disabled=no list=route-aws@il-central
 add address=35.48.0.0/15 disabled=no list=route-aws@il-central
 add address=35.54.60.0/24 disabled=no list=route-aws@il-central
 add address=35.71.122.0/24 disabled=no list=route-aws@il-central
@@ -5023,6 +5047,7 @@ add address=3.5.232.0/22 disabled=no list=route-aws@sa-east
 add address=3.33.2.0/24 disabled=no list=route-aws@sa-east
 add address=3.44.192.0/18 disabled=no list=route-aws@sa-east
 add address=3.44.193.128/25 disabled=no list=route-aws@sa-east
+add address=3.44.196.128/25 disabled=no list=route-aws@sa-east
 add address=13.248.104.0/24 disabled=no list=route-aws@sa-east
 add address=13.248.114.0/24 disabled=no list=route-aws@sa-east
 add address=15.129.30.0/24 disabled=no list=route-aws@sa-east
@@ -5343,6 +5368,7 @@ add address=3.21.86.0/23 disabled=no list=route-aws@us-east
 add address=3.33.44.0/22 disabled=no list=route-aws@us-east
 add address=3.41.128.0/17 disabled=no list=route-aws@us-east
 add address=3.41.208.0/25 disabled=no list=route-aws@us-east
+add address=3.41.224.0/25 disabled=no list=route-aws@us-east
 add address=3.43.64.0/18 disabled=no list=route-aws@us-east
 add address=3.43.80.0/25 disabled=no list=route-aws@us-east
 add address=3.80.0.0/12 disabled=no list=route-aws@us-east
@@ -7106,6 +7132,7 @@ add address=3.5.76.0/22 disabled=no list=route-aws@us-west
 add address=3.5.80.0/21 disabled=no list=route-aws@us-west
 add address=3.5.160.0/22 disabled=no list=route-aws@us-west
 add address=3.42.0.0/17 disabled=no list=route-aws@us-west
+add address=3.42.16.128/25 disabled=no list=route-aws@us-west
 add address=3.42.128.0/17 disabled=no list=route-aws@us-west
 add address=3.101.0.0/16 disabled=no list=route-aws@us-west
 add address=3.101.52.208/30 disabled=no list=route-aws@us-west
@@ -7285,6 +7312,7 @@ add address=18.88.128.0/18 disabled=no list=route-aws@us-west
 add address=18.96.128.0/19 disabled=no list=route-aws@us-west
 add address=18.98.0.0/18 disabled=no list=route-aws@us-west
 add address=18.98.20.128/25 disabled=no list=route-aws@us-west
+add address=18.98.52.0/25 disabled=no list=route-aws@us-west
 add address=18.144.0.0/15 disabled=no list=route-aws@us-west
 add address=18.144.76.32/29 disabled=no list=route-aws@us-west
 add address=18.144.76.128/25 disabled=no list=route-aws@us-west

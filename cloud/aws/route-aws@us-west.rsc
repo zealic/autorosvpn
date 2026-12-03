@@ -28,6 +28,7 @@ add address=3.5.76.0/22 disabled=no list=route-aws@us-west
 add address=3.5.80.0/21 disabled=no list=route-aws@us-west
 add address=3.5.160.0/22 disabled=no list=route-aws@us-west
 add address=3.42.0.0/17 disabled=no list=route-aws@us-west
+add address=3.42.16.128/25 disabled=no list=route-aws@us-west
 add address=3.42.128.0/17 disabled=no list=route-aws@us-west
 add address=3.101.0.0/16 disabled=no list=route-aws@us-west
 add address=3.101.52.208/30 disabled=no list=route-aws@us-west
@@ -207,6 +208,7 @@ add address=18.88.128.0/18 disabled=no list=route-aws@us-west
 add address=18.96.128.0/19 disabled=no list=route-aws@us-west
 add address=18.98.0.0/18 disabled=no list=route-aws@us-west
 add address=18.98.20.128/25 disabled=no list=route-aws@us-west
+add address=18.98.52.0/25 disabled=no list=route-aws@us-west
 add address=18.144.0.0/15 disabled=no list=route-aws@us-west
 add address=18.144.76.32/29 disabled=no list=route-aws@us-west
 add address=18.144.76.128/25 disabled=no list=route-aws@us-west

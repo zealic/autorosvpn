@@ -80,6 +80,7 @@ add address=16.12.18.0/23 disabled=no list=route-aws@eu-west-3
 add address=16.12.20.0/24 disabled=no list=route-aws@eu-west-3
 add address=18.98.64.0/19 disabled=no list=route-aws@eu-west-3
 add address=18.98.66.128/25 disabled=no list=route-aws@eu-west-3
+add address=18.98.68.128/25 disabled=no list=route-aws@eu-west-3
 add address=32.240.0.0/15 disabled=no list=route-aws@eu-west-3
 add address=35.34.105.0/24 disabled=no list=route-aws@eu-west-3
 add address=35.55.22.0/24 disabled=no list=route-aws@eu-west-3
