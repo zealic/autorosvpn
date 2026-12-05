@@ -807,6 +807,7 @@ add address=2402:8300::/32 disabled=no list=novpn.ipv6
 add address=2402:8380::/32 disabled=no list=novpn.ipv6
 add address=2402:8420::/32 disabled=no list=novpn.ipv6
 add address=2402:85c0::/32 disabled=no list=novpn.ipv6
+add address=2402:8660::/32 disabled=no list=novpn.ipv6
 add address=2402:8800::/32 disabled=no list=novpn.ipv6
 add address=2402:8840::/32 disabled=no list=novpn.ipv6
 add address=2402:8900::/32 disabled=no list=novpn.ipv6

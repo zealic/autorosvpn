@@ -75,6 +75,10 @@ add address=16.12.96.0/21 disabled=no list=route-aws@us-west-2
 add address=16.12.104.0/21 disabled=no list=route-aws@us-west-2
 add address=16.12.112.0/21 disabled=no list=route-aws@us-west-2
 add address=16.15.32.0/20 disabled=no list=route-aws@us-west-2
+add address=16.21.96.0/22 disabled=no list=route-aws@us-west-2
+add address=16.21.100.0/22 disabled=no list=route-aws@us-west-2
+add address=16.21.104.0/22 disabled=no list=route-aws@us-west-2
+add address=16.21.108.0/22 disabled=no list=route-aws@us-west-2
 add address=16.71.0.0/18 disabled=no list=route-aws@us-west-2
 add address=16.71.64.0/18 disabled=no list=route-aws@us-west-2
 add address=16.144.0.0/16 disabled=no list=route-aws@us-west-2
@@ -381,6 +385,7 @@ add address=64.66.129.0/24 disabled=no list=route-aws@us-west-2
 add address=64.66.130.0/24 disabled=no list=route-aws@us-west-2
 add address=64.66.134.0/24 disabled=no list=route-aws@us-west-2
 add address=64.113.192.0/22 disabled=no list=route-aws@us-west-2
+add address=64.113.200.0/21 disabled=no list=route-aws@us-west-2
 add address=64.113.223.0/24 disabled=no list=route-aws@us-west-2
 add address=64.252.65.0/24 disabled=no list=route-aws@us-west-2
 add address=64.252.70.0/24 disabled=no list=route-aws@us-west-2

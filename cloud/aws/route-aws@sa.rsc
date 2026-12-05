@@ -24,6 +24,7 @@ add address=3.33.2.0/24 disabled=no list=route-aws@sa
 add address=3.44.192.0/18 disabled=no list=route-aws@sa
 add address=3.44.193.128/25 disabled=no list=route-aws@sa
 add address=3.44.196.128/25 disabled=no list=route-aws@sa
+add address=3.45.144.0/20 disabled=no list=route-aws@sa
 add address=13.248.81.0/24 disabled=no list=route-aws@sa
 add address=13.248.104.0/24 disabled=no list=route-aws@sa
 add address=13.248.114.0/24 disabled=no list=route-aws@sa

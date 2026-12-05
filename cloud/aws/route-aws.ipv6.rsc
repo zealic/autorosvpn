@@ -6084,6 +6084,8 @@ add address=2600:f0fb:c807::/48 disabled=no list=route-aws
 add address=2600:f0fb:c807::/48 disabled=no list=route-aws
 add address=2600:f0fb:c808::/48 disabled=no list=route-aws
 add address=2600:f0fb:c808::/48 disabled=no list=route-aws
+add address=2600:f0fb:c809::/48 disabled=no list=route-aws
+add address=2600:f0fb:c809::/48 disabled=no list=route-aws
 add address=2600:f0fb:c900:1000::/52 disabled=no list=route-aws
 add address=2600:f0fb:c900:1000::/52 disabled=no list=route-aws
 add address=2600:f0fb:c900:2000::/52 disabled=no list=route-aws
