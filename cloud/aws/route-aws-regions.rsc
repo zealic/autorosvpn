@@ -6065,6 +6065,7 @@ add address=15.248.167.22/32 disabled=no list=route-aws@us
 add address=15.248.167.23/32 disabled=no list=route-aws@us
 add address=15.248.176.0/21 disabled=no list=route-aws@us
 add address=15.248.184.0/21 disabled=no list=route-aws@us
+add address=15.248.192.0/31 disabled=no list=route-aws@us
 add address=15.248.195.0/24 disabled=no list=route-aws@us
 add address=15.248.198.0/24 disabled=no list=route-aws@us
 add address=15.248.208.0/26 disabled=no list=route-aws@us

@@ -3348,6 +3348,7 @@ add address=15.248.167.23/32 disabled=no list=route-aws
 add address=15.248.168.0/21 disabled=no list=route-aws
 add address=15.248.176.0/21 disabled=no list=route-aws
 add address=15.248.184.0/21 disabled=no list=route-aws
+add address=15.248.192.0/31 disabled=no list=route-aws
 add address=15.248.193.0/31 disabled=no list=route-aws
 add address=15.248.194.0/24 disabled=no list=route-aws
 add address=15.248.195.0/24 disabled=no list=route-aws

@@ -7089,6 +7089,7 @@ add address=15.248.167.21/32 disabled=no list=route-aws@us-south
 add address=15.248.167.22/32 disabled=no list=route-aws@us-south
 add address=15.248.167.23/32 disabled=no list=route-aws@us-south
 add address=15.248.176.0/21 disabled=no list=route-aws@us-south
+add address=15.248.192.0/31 disabled=no list=route-aws@us-south
 add address=15.248.195.0/24 disabled=no list=route-aws@us-south
 add address=15.248.198.0/24 disabled=no list=route-aws@us-south
 add address=16.15.60.0/22 disabled=no list=route-aws@us-south
