@@ -97,6 +97,7 @@ add address=16.174.54.0/23 disabled=no list=route-aws@ca
 add address=16.174.56.0/22 disabled=no list=route-aws@ca
 add address=16.174.90.128/25 disabled=no list=route-aws@ca
 add address=16.174.136.0/22 disabled=no list=route-aws@ca
+add address=16.174.214.0/23 disabled=no list=route-aws@ca
 add address=16.175.0.0/16 disabled=no list=route-aws@ca
 add address=18.99.0.0/19 disabled=no list=route-aws@ca
 add address=18.99.4.128/25 disabled=no list=route-aws@ca

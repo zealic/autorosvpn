@@ -13,7 +13,7 @@ add address=51.0.136.0/23 disabled=no list=route-aws@eusc-de-east-1
 add address=51.0.138.0/23 disabled=no list=route-aws@eusc-de-east-1
 add address=51.0.140.0/23 disabled=no list=route-aws@eusc-de-east-1
 add address=51.0.142.0/23 disabled=no list=route-aws@eusc-de-east-1
-add address=51.0.248.0/24 disabled=no list=route-aws@eusc-de-east-1
+add address=51.0.248.0/31 disabled=no list=route-aws@eusc-de-east-1
 add address=51.0.249.0/24 disabled=no list=route-aws@eusc-de-east-1
 add address=51.0.250.0/31 disabled=no list=route-aws@eusc-de-east-1
 add address=51.0.250.2/31 disabled=no list=route-aws@eusc-de-east-1
