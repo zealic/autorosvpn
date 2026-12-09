@@ -448,6 +448,7 @@ add address=2606:f40:fffe::/48 disabled=no list=route-aws@us-east
 add address=2620:107:3002::/64 disabled=no list=route-aws@us-east
 add address=2620:107:4000:4::/64 disabled=no list=route-aws@us-east
 add address=2620:107:4000:8b00::/56 disabled=no list=route-aws@us-east
+add address=2620:107:4000:8c00::/56 disabled=no list=route-aws@us-east
 add address=2620:107:4000:9::/64 disabled=no list=route-aws@us-east
 add address=2620:107:4000:900a::/64 disabled=no list=route-aws@us-east
 add address=2620:107:4000:900b::/64 disabled=no list=route-aws@us-east

@@ -675,6 +675,10 @@ add address=15.248.128.0/21 disabled=no list=route-aws@ap
 add address=15.248.141.0/24 disabled=no list=route-aws@ap
 add address=15.248.144.0/21 disabled=no list=route-aws@ap
 add address=15.248.200.0/26 disabled=no list=route-aws@ap
+add address=15.248.200.64/32 disabled=no list=route-aws@ap
+add address=15.248.200.65/32 disabled=no list=route-aws@ap
+add address=15.248.200.66/32 disabled=no list=route-aws@ap
+add address=15.248.200.67/32 disabled=no list=route-aws@ap
 add address=15.249.0.0/16 disabled=no list=route-aws@ap
 add address=15.251.0.8/32 disabled=no list=route-aws@ap
 add address=15.251.0.9/32 disabled=no list=route-aws@ap
@@ -712,6 +716,7 @@ add address=16.26.0.0/16 disabled=no list=route-aws@ap
 add address=16.27.0.0/16 disabled=no list=route-aws@ap
 add address=16.27.92.0/25 disabled=no list=route-aws@ap
 add address=16.27.108.0/22 disabled=no list=route-aws@ap
+add address=16.27.196.0/23 disabled=no list=route-aws@ap
 add address=16.50.0.0/15 disabled=no list=route-aws@ap
 add address=16.50.66.0/24 disabled=no list=route-aws@ap
 add address=16.50.67.0/26 disabled=no list=route-aws@ap

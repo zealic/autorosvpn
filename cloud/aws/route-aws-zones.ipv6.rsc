@@ -2961,6 +2961,7 @@ add address=2606:f40:fffe::/48 disabled=no list=route-aws@us-east
 add address=2620:107:3002::/64 disabled=no list=route-aws@us-east
 add address=2620:107:4000:4::/64 disabled=no list=route-aws@us-east
 add address=2620:107:4000:8b00::/56 disabled=no list=route-aws@us-east
+add address=2620:107:4000:8c00::/56 disabled=no list=route-aws@us-east
 add address=2620:107:4000:9::/64 disabled=no list=route-aws@us-east
 add address=2620:107:4000:900a::/64 disabled=no list=route-aws@us-east
 add address=2620:107:4000:900b::/64 disabled=no list=route-aws@us-east
@@ -3407,6 +3408,7 @@ add address=2600:f0f3:f010:3700::/56 disabled=no list=route-aws@us-west
 add address=2600:f0f3:f010:3900::/56 disabled=no list=route-aws@us-west
 add address=2600:f0fb:8000::/40 disabled=no list=route-aws@us-west
 add address=2600:f0fb:c006::/48 disabled=no list=route-aws@us-west
+add address=2600:f0fb:c00c::/48 disabled=no list=route-aws@us-west
 add address=2600:f0fb:c804::/48 disabled=no list=route-aws@us-west
 add address=2600:f0fb:c900:6000::/52 disabled=no list=route-aws@us-west
 add address=2600:f0fb:ca04::/52 disabled=no list=route-aws@us-west

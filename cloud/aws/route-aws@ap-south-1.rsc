@@ -96,6 +96,10 @@ add address=15.230.215.0/24 disabled=no list=route-aws@ap-south-1
 add address=15.230.253.0/24 disabled=no list=route-aws@ap-south-1
 add address=15.248.24.0/22 disabled=no list=route-aws@ap-south-1
 add address=15.248.200.0/26 disabled=no list=route-aws@ap-south-1
+add address=15.248.200.64/32 disabled=no list=route-aws@ap-south-1
+add address=15.248.200.65/32 disabled=no list=route-aws@ap-south-1
+add address=15.248.200.66/32 disabled=no list=route-aws@ap-south-1
+add address=15.248.200.67/32 disabled=no list=route-aws@ap-south-1
 add address=15.252.0.0/16 disabled=no list=route-aws@ap-south-1
 add address=15.252.46.0/23 disabled=no list=route-aws@ap-south-1
 add address=15.252.48.0/23 disabled=no list=route-aws@ap-south-1

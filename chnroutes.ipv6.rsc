@@ -87,6 +87,7 @@ add address=2001:df7:1480::/48 disabled=no list=chnroutes.ipv6
 add address=2001:df7:6600::/48 disabled=no list=chnroutes.ipv6
 add address=2001:df7:d940::/48 disabled=no list=chnroutes.ipv6
 add address=2001:df7:e580::/48 disabled=no list=chnroutes.ipv6
+add address=2001:df7:fd40::/48 disabled=no list=chnroutes.ipv6
 add address=2001:e08::/32 disabled=no list=chnroutes.ipv6
 add address=2001:e18::/32 disabled=no list=chnroutes.ipv6
 add address=2001:e80::/32 disabled=no list=chnroutes.ipv6
