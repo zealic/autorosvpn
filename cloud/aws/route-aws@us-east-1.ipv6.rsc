@@ -241,6 +241,7 @@ add address=2600:f0fb:c007::/48 disabled=no list=route-aws@us-east-1
 add address=2600:f0fb:c009::/48 disabled=no list=route-aws@us-east-1
 add address=2600:f0fb:c00a::/48 disabled=no list=route-aws@us-east-1
 add address=2600:f0fb:c00b::/48 disabled=no list=route-aws@us-east-1
+add address=2600:f0fb:c00d::/48 disabled=no list=route-aws@us-east-1
 add address=2600:f0fb:c0ff::/56 disabled=no list=route-aws@us-east-1
 add address=2600:f0fb:c800::/48 disabled=no list=route-aws@us-east-1
 add address=2600:f0fb:c801::/48 disabled=no list=route-aws@us-east-1

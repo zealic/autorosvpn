@@ -709,6 +709,7 @@ add address=40.163.0.0/24 disabled=no list=route-aws@us-east
 add address=40.163.4.0/24 disabled=no list=route-aws@us-east
 add address=40.163.6.0/24 disabled=no list=route-aws@us-east
 add address=40.163.7.0/24 disabled=no list=route-aws@us-east
+add address=40.163.8.0/24 disabled=no list=route-aws@us-east
 add address=40.235.64.0/18 disabled=no list=route-aws@us-east
 add address=40.235.192.0/18 disabled=no list=route-aws@us-east
 add address=44.192.0.0/11 disabled=no list=route-aws@us-east
