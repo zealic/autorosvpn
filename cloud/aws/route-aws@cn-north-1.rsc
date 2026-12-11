@@ -84,7 +84,6 @@ add address=71.137.22.0/23 disabled=no list=route-aws@cn-north-1
 add address=71.137.24.0/23 disabled=no list=route-aws@cn-north-1
 add address=71.137.26.0/23 disabled=no list=route-aws@cn-north-1
 add address=71.137.28.0/23 disabled=no list=route-aws@cn-north-1
-add address=107.176.0.0/15 disabled=no list=route-aws@cn-north-1
 add address=140.179.0.0/16 disabled=no list=route-aws@cn-north-1
 add address=140.179.15.0/26 disabled=no list=route-aws@cn-north-1
 add address=140.179.15.64/26 disabled=no list=route-aws@cn-north-1

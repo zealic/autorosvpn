@@ -89,7 +89,6 @@ add address=2606:7b40:1a47:4000::/60 disabled=no list=route-aws@ap-southeast-2
 add address=2606:7b40:1a47:4340::/60 disabled=no list=route-aws@ap-southeast-2
 add address=2606:7b40:1b07:4000::/56 disabled=no list=route-aws@ap-southeast-2
 add address=2606:7b40:1b07:4100::/56 disabled=no list=route-aws@ap-southeast-2
-add address=2606:7b40:1b07:4200::/56 disabled=no list=route-aws@ap-southeast-2
 add address=2606:7b40:1dd4:7400::/60 disabled=no list=route-aws@ap-southeast-2
 add address=2606:f40:2a00::/40 disabled=no list=route-aws@ap-southeast-2
 add address=2606:f40:aa00::/40 disabled=no list=route-aws@ap-southeast-2

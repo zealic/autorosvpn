@@ -679,6 +679,10 @@ add address=15.248.200.64/32 disabled=no list=route-aws@ap
 add address=15.248.200.65/32 disabled=no list=route-aws@ap
 add address=15.248.200.66/32 disabled=no list=route-aws@ap
 add address=15.248.200.67/32 disabled=no list=route-aws@ap
+add address=15.248.200.68/32 disabled=no list=route-aws@ap
+add address=15.248.200.69/32 disabled=no list=route-aws@ap
+add address=15.248.200.70/32 disabled=no list=route-aws@ap
+add address=15.248.200.71/32 disabled=no list=route-aws@ap
 add address=15.249.0.0/16 disabled=no list=route-aws@ap
 add address=15.251.0.8/32 disabled=no list=route-aws@ap
 add address=15.251.0.9/32 disabled=no list=route-aws@ap

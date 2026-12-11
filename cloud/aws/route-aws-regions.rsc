@@ -782,6 +782,10 @@ add address=15.248.200.64/32 disabled=no list=route-aws@ap
 add address=15.248.200.65/32 disabled=no list=route-aws@ap
 add address=15.248.200.66/32 disabled=no list=route-aws@ap
 add address=15.248.200.67/32 disabled=no list=route-aws@ap
+add address=15.248.200.68/32 disabled=no list=route-aws@ap
+add address=15.248.200.69/32 disabled=no list=route-aws@ap
+add address=15.248.200.70/32 disabled=no list=route-aws@ap
+add address=15.248.200.71/32 disabled=no list=route-aws@ap
 add address=15.249.0.0/16 disabled=no list=route-aws@ap
 add address=15.251.0.8/32 disabled=no list=route-aws@ap
 add address=15.251.0.9/32 disabled=no list=route-aws@ap
@@ -2424,7 +2428,6 @@ add address=71.137.22.0/23 disabled=no list=route-aws@cn
 add address=71.137.24.0/23 disabled=no list=route-aws@cn
 add address=71.137.26.0/23 disabled=no list=route-aws@cn
 add address=71.137.28.0/23 disabled=no list=route-aws@cn
-add address=107.176.0.0/15 disabled=no list=route-aws@cn
 add address=140.179.0.0/16 disabled=no list=route-aws@cn
 add address=140.179.15.0/26 disabled=no list=route-aws@cn
 add address=140.179.15.64/26 disabled=no list=route-aws@cn
@@ -4355,6 +4358,8 @@ add address=51.72.26.128/25 disabled=no list=route-aws@eusc
 add address=51.72.40.0/25 disabled=no list=route-aws@eusc
 add address=51.72.40.128/28 disabled=no list=route-aws@eusc
 add address=51.72.40.144/28 disabled=no list=route-aws@eusc
+add address=51.72.48.0/22 disabled=no list=route-aws@eusc
+add address=51.72.52.0/22 disabled=no list=route-aws@eusc
 add address=51.72.56.0/22 disabled=no list=route-aws@eusc
 add address=51.72.74.0/23 disabled=no list=route-aws@eusc
 add address=51.72.96.0/23 disabled=no list=route-aws@eusc

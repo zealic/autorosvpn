@@ -6076,6 +6076,8 @@ add address=2600:f0fb:c00d::/48 disabled=no list=route-aws
 add address=2600:f0fb:c00d::/48 disabled=no list=route-aws
 add address=2600:f0fb:c0ff::/56 disabled=no list=route-aws
 add address=2600:f0fb:c0ff::/56 disabled=no list=route-aws
+add address=2600:f0fb:c80a::/48 disabled=no list=route-aws
+add address=2600:f0fb:c80a::/48 disabled=no list=route-aws
 add address=2600:f0fb:c800::/48 disabled=no list=route-aws
 add address=2600:f0fb:c800::/48 disabled=no list=route-aws
 add address=2600:f0fb:c801::/48 disabled=no list=route-aws
@@ -6337,6 +6339,8 @@ add address=2606:7b40:1a2f:c340::/60 disabled=no list=route-aws
 add address=2606:7b40:1a2f:c340::/60 disabled=no list=route-aws
 add address=2606:7b40:1a3c:330::/60 disabled=no list=route-aws
 add address=2606:7b40:1a3c:330::/60 disabled=no list=route-aws
+add address=2606:7b40:1a3f:4000::/60 disabled=no list=route-aws
+add address=2606:7b40:1a3f:4000::/60 disabled=no list=route-aws
 add address=2606:7b40:1a3f:4200::/60 disabled=no list=route-aws
 add address=2606:7b40:1a3f:4200::/60 disabled=no list=route-aws
 add address=2606:7b40:1a3f:4240::/60 disabled=no list=route-aws
