@@ -6423,6 +6423,8 @@ add address=2606:7b40:1a45:c000::/60 disabled=no list=route-aws
 add address=2606:7b40:1a45:c000::/60 disabled=no list=route-aws
 add address=2606:7b40:1a45:c340::/60 disabled=no list=route-aws
 add address=2606:7b40:1a45:c340::/60 disabled=no list=route-aws
+add address=2606:7b40:1a46:4340::/60 disabled=no list=route-aws
+add address=2606:7b40:1a46:4340::/60 disabled=no list=route-aws
 add address=2606:7b40:1a46:8000::/60 disabled=no list=route-aws
 add address=2606:7b40:1a46:8000::/60 disabled=no list=route-aws
 add address=2606:7b40:1a46:c000::/60 disabled=no list=route-aws
