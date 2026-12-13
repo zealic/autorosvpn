@@ -8243,6 +8243,7 @@ add address=56.241.0.0/16 disabled=no list=route-aws
 add address=56.242.0.0/16 disabled=no list=route-aws
 add address=56.243.0.0/16 disabled=no list=route-aws
 add address=56.244.0.0/16 disabled=no list=route-aws
+add address=56.244.0.0/16 disabled=no list=route-aws
 add address=56.245.0.0/16 disabled=no list=route-aws
 add address=56.246.0.0/16 disabled=no list=route-aws
 add address=56.247.0.0/16 disabled=no list=route-aws
