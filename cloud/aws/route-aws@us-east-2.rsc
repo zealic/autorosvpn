@@ -246,6 +246,9 @@ add address=16.15.28.0/22 disabled=no list=route-aws@us-east-2
 add address=16.15.124.0/22 disabled=no list=route-aws@us-east-2
 add address=16.15.128.0/22 disabled=no list=route-aws@us-east-2
 add address=16.15.132.0/22 disabled=no list=route-aws@us-east-2
+add address=16.15.136.0/22 disabled=no list=route-aws@us-east-2
+add address=16.15.140.0/22 disabled=no list=route-aws@us-east-2
+add address=16.15.144.0/22 disabled=no list=route-aws@us-east-2
 add address=16.58.0.0/16 disabled=no list=route-aws@us-east-2
 add address=16.58.2.0/23 disabled=no list=route-aws@us-east-2
 add address=16.59.0.0/16 disabled=no list=route-aws@us-east-2
