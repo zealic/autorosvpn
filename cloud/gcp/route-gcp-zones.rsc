@@ -754,6 +754,7 @@ add address=34.183.76.0/22 disabled=no list=route-gcp@us-central
 add address=34.183.96.0/21 disabled=no list=route-gcp@us-central
 add address=34.183.115.0/24 disabled=no list=route-gcp@us-central
 add address=34.183.144.0/20 disabled=no list=route-gcp@us-central
+add address=34.183.192.0/20 disabled=no list=route-gcp@us-central
 add address=34.184.16.0/22 disabled=no list=route-gcp@us-central
 add address=34.184.40.0/21 disabled=no list=route-gcp@us-central
 add address=34.184.48.0/22 disabled=no list=route-gcp@us-central
@@ -761,6 +762,7 @@ add address=34.184.76.0/22 disabled=no list=route-gcp@us-central
 add address=34.184.96.0/21 disabled=no list=route-gcp@us-central
 add address=34.184.116.0/24 disabled=no list=route-gcp@us-central
 add address=34.184.144.0/20 disabled=no list=route-gcp@us-central
+add address=34.184.192.0/20 disabled=no list=route-gcp@us-central
 add address=35.184.0.0/16 disabled=no list=route-gcp@us-central
 add address=35.186.0.0/17 disabled=no list=route-gcp@us-central
 add address=35.186.128.0/20 disabled=no list=route-gcp@us-central
@@ -897,6 +899,8 @@ add address=34.183.88.0/21 disabled=no list=route-gcp@us-east
 add address=34.183.105.0/24 disabled=no list=route-gcp@us-east
 add address=34.183.130.0/24 disabled=no list=route-gcp@us-east
 add address=34.183.175.0/24 disabled=no list=route-gcp@us-east
+add address=34.183.178.0/24 disabled=no list=route-gcp@us-east
+add address=34.183.184.0/21 disabled=no list=route-gcp@us-east
 add address=34.184.4.0/23 disabled=no list=route-gcp@us-east
 add address=34.184.12.0/22 disabled=no list=route-gcp@us-east
 add address=34.184.32.0/23 disabled=no list=route-gcp@us-east
@@ -909,6 +913,8 @@ add address=34.184.88.0/21 disabled=no list=route-gcp@us-east
 add address=34.184.104.0/24 disabled=no list=route-gcp@us-east
 add address=34.184.130.0/24 disabled=no list=route-gcp@us-east
 add address=34.184.174.0/24 disabled=no list=route-gcp@us-east
+add address=34.184.177.0/24 disabled=no list=route-gcp@us-east
+add address=34.184.184.0/21 disabled=no list=route-gcp@us-east
 add address=34.186.32.0/19 disabled=no list=route-gcp@us-east
 add address=34.186.64.0/18 disabled=no list=route-gcp@us-east
 add address=34.186.224.0/19 disabled=no list=route-gcp@us-east

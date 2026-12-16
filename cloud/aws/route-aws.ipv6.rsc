@@ -2871,6 +2871,7 @@ add address=2600:1f01:4946::/47 disabled=no list=route-aws
 add address=2600:1f01:4948::/47 disabled=no list=route-aws
 add address=2600:1f01:4950::/47 disabled=no list=route-aws
 add address=2600:1f01:4952::/47 disabled=no list=route-aws
+add address=2600:1f01:4954::/47 disabled=no list=route-aws
 add address=2600:1f1a:4bd9:d100::/56 disabled=no list=route-aws
 add address=2600:1f1a:4ff6:d500::/56 disabled=no list=route-aws
 add address=2600:1f1a:41c6:700::/56 disabled=no list=route-aws

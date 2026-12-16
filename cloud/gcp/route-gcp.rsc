@@ -619,6 +619,9 @@ add address=34.183.174.0/24 disabled=no list=route-gcp
 add address=34.183.175.0/24 disabled=no list=route-gcp
 add address=34.183.176.0/24 disabled=no list=route-gcp
 add address=34.183.177.0/24 disabled=no list=route-gcp
+add address=34.183.178.0/24 disabled=no list=route-gcp
+add address=34.183.184.0/21 disabled=no list=route-gcp
+add address=34.183.192.0/20 disabled=no list=route-gcp
 add address=34.184.0.0/24 disabled=no list=route-gcp
 add address=34.184.1.0/24 disabled=no list=route-gcp
 add address=34.184.2.0/24 disabled=no list=route-gcp
@@ -705,6 +708,9 @@ add address=34.184.172.0/23 disabled=no list=route-gcp
 add address=34.184.174.0/24 disabled=no list=route-gcp
 add address=34.184.175.0/24 disabled=no list=route-gcp
 add address=34.184.176.0/24 disabled=no list=route-gcp
+add address=34.184.177.0/24 disabled=no list=route-gcp
+add address=34.184.184.0/21 disabled=no list=route-gcp
+add address=34.184.192.0/20 disabled=no list=route-gcp
 add address=34.185.64.0/18 disabled=no list=route-gcp
 add address=34.185.128.0/17 disabled=no list=route-gcp
 add address=34.186.0.0/19 disabled=no list=route-gcp

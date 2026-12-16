@@ -33,6 +33,7 @@ add address=51.72.96.0/23 disabled=no list=route-aws@eusc
 add address=51.72.98.0/23 disabled=no list=route-aws@eusc
 add address=51.72.100.0/23 disabled=no list=route-aws@eusc
 add address=51.72.102.0/24 disabled=no list=route-aws@eusc
+add address=51.72.108.0/23 disabled=no list=route-aws@eusc
 add address=51.74.0.0/20 disabled=no list=route-aws@eusc
 add address=51.74.16.0/24 disabled=no list=route-aws@eusc
 add address=51.74.17.0/24 disabled=no list=route-aws@eusc

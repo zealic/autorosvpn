@@ -129,6 +129,7 @@ add address=2600:1f01:4902:3:8000::/65 disabled=no list=route-aws@eu-central-1
 add address=2600:1f01:4902:3::/65 disabled=no list=route-aws@eu-central-1
 add address=2600:1f01:4902:100::/56 disabled=no list=route-aws@eu-central-1
 add address=2600:1f01:4902::/65 disabled=no list=route-aws@eu-central-1
+add address=2600:1f01:4954::/47 disabled=no list=route-aws@eu-central-1
 add address=2600:1ffd:80a7::/48 disabled=no list=route-aws@eu-central-1
 add address=2600:1ffd:80c8::/48 disabled=no list=route-aws@eu-central-1
 add address=2600:1ffd:80cb::/48 disabled=no list=route-aws@eu-central-1

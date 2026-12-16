@@ -627,6 +627,7 @@ add address=54.255.254.192/26 disabled=no list=route-aws@ap-southeast
 add address=56.10.0.0/16 disabled=no list=route-aws@ap-southeast
 add address=56.10.72.0/22 disabled=no list=route-aws@ap-southeast
 add address=56.10.76.0/22 disabled=no list=route-aws@ap-southeast
+add address=56.10.210.0/23 disabled=no list=route-aws@ap-southeast
 add address=56.11.0.0/16 disabled=no list=route-aws@ap-southeast
 add address=56.61.0.0/16 disabled=no list=route-aws@ap-southeast
 add address=56.62.0.0/16 disabled=no list=route-aws@ap-southeast
