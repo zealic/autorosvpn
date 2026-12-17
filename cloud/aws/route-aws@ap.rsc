@@ -769,6 +769,7 @@ add address=16.112.252.128/25 disabled=no list=route-aws@ap
 add address=16.113.0.0/16 disabled=no list=route-aws@ap
 add address=16.113.58.0/23 disabled=no list=route-aws@ap
 add address=16.113.80.0/22 disabled=no list=route-aws@ap
+add address=16.113.212.0/23 disabled=no list=route-aws@ap
 add address=16.140.0.0/16 disabled=no list=route-aws@ap
 add address=16.141.0.0/16 disabled=no list=route-aws@ap
 add address=16.156.0.0/15 disabled=no list=route-aws@ap

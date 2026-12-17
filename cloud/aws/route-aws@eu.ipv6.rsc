@@ -89,6 +89,7 @@ add address=2a05:d021:c::/48 disabled=no list=route-aws@eu
 add address=2a05:d022:1c::/48 disabled=no list=route-aws@eu
 add address=2a05:d022::/36 disabled=no list=route-aws@eu
 add address=2a05:d024:18::/48 disabled=no list=route-aws@eu
+add address=2a05:d024:1000::/36 disabled=no list=route-aws@eu
 add address=2a05:d024:8000::/36 disabled=no list=route-aws@eu
 add address=2a05:d024::/36 disabled=no list=route-aws@eu
 add address=2a05:d026::/36 disabled=no list=route-aws@eu
@@ -486,6 +487,7 @@ add address=2600:1f01:4918::/47 disabled=no list=route-aws@eu
 add address=2600:1f01:4934::/47 disabled=no list=route-aws@eu
 add address=2600:1f01:4950::/47 disabled=no list=route-aws@eu
 add address=2600:1f01:4954::/47 disabled=no list=route-aws@eu
+add address=2600:1f01:4956::/47 disabled=no list=route-aws@eu
 add address=2600:1ffd:80a7::/48 disabled=no list=route-aws@eu
 add address=2600:1ffd:80c8::/48 disabled=no list=route-aws@eu
 add address=2600:1ffd:80cb::/48 disabled=no list=route-aws@eu
