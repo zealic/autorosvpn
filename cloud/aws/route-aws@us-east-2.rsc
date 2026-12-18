@@ -398,7 +398,6 @@ add address=99.77.252.0/24 disabled=no list=route-aws@us-east-2
 add address=99.78.176.0/21 disabled=no list=route-aws@us-east-2
 add address=99.78.216.0/22 disabled=no list=route-aws@us-east-2
 add address=99.150.0.0/21 disabled=no list=route-aws@us-east-2
-add address=103.14.4.0/23 disabled=no list=route-aws@us-east-2
 add address=104.255.57.0/32 disabled=no list=route-aws@us-east-2
 add address=104.255.57.41/32 disabled=no list=route-aws@us-east-2
 add address=104.255.57.164/32 disabled=no list=route-aws@us-east-2

@@ -15,6 +15,7 @@ add address=16.18.0.0/16 disabled=no list=route-aws@eu-central-2
 add address=16.18.68.0/22 disabled=no list=route-aws@eu-central-2
 add address=16.18.95.128/25 disabled=no list=route-aws@eu-central-2
 add address=16.18.164.0/22 disabled=no list=route-aws@eu-central-2
+add address=16.18.246.0/23 disabled=no list=route-aws@eu-central-2
 add address=16.19.0.0/16 disabled=no list=route-aws@eu-central-2
 add address=16.62.0.0/15 disabled=no list=route-aws@eu-central-2
 add address=16.62.7.192/26 disabled=no list=route-aws@eu-central-2

@@ -1513,6 +1513,7 @@ add address=56.69.91.128/25 disabled=no list=route-aws@ap
 add address=56.69.112.0/23 disabled=no list=route-aws@ap
 add address=56.69.224.0/22 disabled=no list=route-aws@ap
 add address=56.70.0.0/16 disabled=no list=route-aws@ap
+add address=56.70.108.0/23 disabled=no list=route-aws@ap
 add address=56.71.0.0/16 disabled=no list=route-aws@ap
 add address=56.96.0.0/16 disabled=no list=route-aws@ap
 add address=56.97.0.0/16 disabled=no list=route-aws@ap

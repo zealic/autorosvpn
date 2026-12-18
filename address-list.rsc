@@ -4364,7 +4364,6 @@ add address=103.205.108.0/22 disabled=no list=novpn
 add address=103.205.116.0/22 disabled=no list=novpn
 add address=103.205.120.0/22 disabled=no list=novpn
 add address=103.205.136.0/22 disabled=no list=novpn
-add address=103.205.162.0/24 disabled=no list=novpn
 add address=103.205.188.0/22 disabled=no list=novpn
 add address=103.205.192.0/22 disabled=no list=novpn
 add address=103.205.196.0/22 disabled=no list=novpn
