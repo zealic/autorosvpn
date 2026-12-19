@@ -1969,6 +1969,7 @@ add address=2620:107:4003::/48 disabled=no list=route-aws@eu
 /ipv6 firewall address-list
 add address=2001:3fc0:800::/40 disabled=no list=route-aws@eusc
 add address=2001:3fc1:4000::/36 disabled=no list=route-aws@eusc
+add address=2001:3fc1:6000::/36 disabled=no list=route-aws@eusc
 add address=2001:3fc1:8000::/36 disabled=no list=route-aws@eusc
 add address=2001:3fc2:8000::/36 disabled=no list=route-aws@eusc
 add address=2001:3fc3:800::/40 disabled=no list=route-aws@eusc

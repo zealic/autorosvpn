@@ -122,6 +122,7 @@ add address=15.252.48.0/23 disabled=no list=route-aws@ap-south-1
 add address=15.252.132.0/22 disabled=no list=route-aws@ap-south-1
 add address=15.252.216.0/23 disabled=no list=route-aws@ap-south-1
 add address=16.4.0.0/16 disabled=no list=route-aws@ap-south-1
+add address=16.4.204.0/23 disabled=no list=route-aws@ap-south-1
 add address=16.12.3.0/24 disabled=no list=route-aws@ap-south-1
 add address=16.12.36.0/22 disabled=no list=route-aws@ap-south-1
 add address=16.12.40.0/23 disabled=no list=route-aws@ap-south-1

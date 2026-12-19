@@ -1018,6 +1018,7 @@ add address=15.252.48.0/23 disabled=no list=route-aws@ap-south
 add address=15.252.132.0/22 disabled=no list=route-aws@ap-south
 add address=15.252.216.0/23 disabled=no list=route-aws@ap-south
 add address=16.4.0.0/16 disabled=no list=route-aws@ap-south
+add address=16.4.204.0/23 disabled=no list=route-aws@ap-south
 add address=16.12.3.0/24 disabled=no list=route-aws@ap-south
 add address=16.12.36.0/22 disabled=no list=route-aws@ap-south
 add address=16.12.40.0/23 disabled=no list=route-aws@ap-south
@@ -4417,6 +4418,7 @@ add address=51.74.22.0/24 disabled=no list=route-aws@eusc-de-east
 add address=51.74.64.0/18 disabled=no list=route-aws@eusc-de-east
 add address=51.74.128.0/18 disabled=no list=route-aws@eusc-de-east
 add address=51.74.192.0/18 disabled=no list=route-aws@eusc-de-east
+add address=51.151.0.0/18 disabled=no list=route-aws@eusc-de-east
 add address=51.164.0.0/15 disabled=no list=route-aws@eusc-de-east
 add address=51.166.0.0/15 disabled=no list=route-aws@eusc-de-east
 add address=51.172.0.0/15 disabled=no list=route-aws@eusc-de-east
@@ -7139,6 +7141,7 @@ add address=15.248.167.22/32 disabled=no list=route-aws@us-south
 add address=15.248.167.23/32 disabled=no list=route-aws@us-south
 add address=15.248.167.24/31 disabled=no list=route-aws@us-south
 add address=15.248.167.26/31 disabled=no list=route-aws@us-south
+add address=15.248.167.28/31 disabled=no list=route-aws@us-south
 add address=15.248.176.0/21 disabled=no list=route-aws@us-south
 add address=15.248.192.0/31 disabled=no list=route-aws@us-south
 add address=15.248.192.2/31 disabled=no list=route-aws@us-south
@@ -7883,6 +7886,8 @@ add address=54.244.46.0/23 disabled=no list=route-aws@us-west
 add address=54.244.52.192/26 disabled=no list=route-aws@us-west
 add address=54.245.0.0/16 disabled=no list=route-aws@us-west
 add address=54.245.168.0/26 disabled=no list=route-aws@us-west
+add address=64.27.3.0/24 disabled=no list=route-aws@us-west
+add address=64.27.10.0/24 disabled=no list=route-aws@us-west
 add address=64.66.128.0/24 disabled=no list=route-aws@us-west
 add address=64.66.129.0/24 disabled=no list=route-aws@us-west
 add address=64.66.130.0/24 disabled=no list=route-aws@us-west

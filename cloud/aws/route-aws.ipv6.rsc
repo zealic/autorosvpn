@@ -1142,6 +1142,8 @@ add address=2001:3fc0:800::/40 disabled=no list=route-aws
 add address=2001:3fc0:800::/40 disabled=no list=route-aws
 add address=2001:3fc1:4000::/36 disabled=no list=route-aws
 add address=2001:3fc1:4000::/36 disabled=no list=route-aws
+add address=2001:3fc1:6000::/36 disabled=no list=route-aws
+add address=2001:3fc1:6000::/36 disabled=no list=route-aws
 add address=2001:3fc1:8000::/36 disabled=no list=route-aws
 add address=2001:3fc1:8000::/36 disabled=no list=route-aws
 add address=2001:3fc2:8000::/36 disabled=no list=route-aws

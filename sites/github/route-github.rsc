@@ -7,6 +7,7 @@ add address=3.219.87.128/32 disabled=no list=route-github
 add address=4.147.189.192/28 disabled=no list=route-github
 add address=4.148.0.0/16 disabled=no list=route-github
 add address=4.149.0.0/18 disabled=no list=route-github
+add address=4.149.56.144/28 disabled=no list=route-github
 add address=4.149.64.0/19 disabled=no list=route-github
 add address=4.149.96.0/19 disabled=no list=route-github
 add address=4.149.128.0/17 disabled=no list=route-github
@@ -5593,6 +5594,7 @@ add address=132.196.0.0/17 disabled=no list=route-github
 add address=132.196.128.0/17 disabled=no list=route-github
 add address=132.220.0.0/16 disabled=no list=route-github
 add address=134.33.0.0/17 disabled=no list=route-github
+add address=134.33.86.160/28 disabled=no list=route-github
 add address=134.33.128.0/17 disabled=no list=route-github
 add address=134.112.42.64/28 disabled=no list=route-github
 add address=134.112.58.144/28 disabled=no list=route-github

@@ -376,6 +376,8 @@ add address=54.244.46.0/23 disabled=no list=route-aws@us-west-2
 add address=54.244.52.192/26 disabled=no list=route-aws@us-west-2
 add address=54.245.0.0/16 disabled=no list=route-aws@us-west-2
 add address=54.245.168.0/26 disabled=no list=route-aws@us-west-2
+add address=64.27.3.0/24 disabled=no list=route-aws@us-west-2
+add address=64.27.10.0/24 disabled=no list=route-aws@us-west-2
 add address=64.66.128.0/24 disabled=no list=route-aws@us-west-2
 add address=64.66.129.0/24 disabled=no list=route-aws@us-west-2
 add address=64.66.130.0/24 disabled=no list=route-aws@us-west-2
