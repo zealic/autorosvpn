@@ -2059,6 +2059,7 @@ add address=173.83.212.0/24 disabled=no list=route-aws@ap-southeast
 add address=173.83.219.0/24 disabled=no list=route-aws@ap-southeast
 add address=175.41.128.0/18 disabled=no list=route-aws@ap-southeast
 add address=182.24.0.0/14 disabled=no list=route-aws@ap-southeast
+add address=182.24.66.0/23 disabled=no list=route-aws@ap-southeast
 add address=203.83.220.0/22 disabled=no list=route-aws@ap-southeast
 add address=216.198.233.0/24 disabled=no list=route-aws@ap-southeast
 add address=216.198.234.0/24 disabled=no list=route-aws@ap-southeast
@@ -5066,6 +5067,7 @@ add address=78.14.0.0/15 disabled=no list=route-aws@mx-central
 add address=78.14.116.0/23 disabled=no list=route-aws@mx-central
 add address=78.14.149.0/25 disabled=no list=route-aws@mx-central
 add address=78.14.176.0/22 disabled=no list=route-aws@mx-central
+add address=78.15.26.0/23 disabled=no list=route-aws@mx-central
 add address=104.255.57.98/32 disabled=no list=route-aws@mx-central
 add address=104.255.57.100/32 disabled=no list=route-aws@mx-central
 add address=104.255.57.101/32 disabled=no list=route-aws@mx-central

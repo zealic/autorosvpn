@@ -1937,6 +1937,7 @@ add address=176.32.64.0/19 disabled=no list=route-aws@ap
 add address=176.34.0.0/19 disabled=no list=route-aws@ap
 add address=176.34.32.0/19 disabled=no list=route-aws@ap
 add address=182.24.0.0/14 disabled=no list=route-aws@ap
+add address=182.24.66.0/23 disabled=no list=route-aws@ap
 add address=192.31.213.0/24 disabled=no list=route-aws@ap
 add address=203.83.220.0/22 disabled=no list=route-aws@ap
 add address=208.78.130.0/23 disabled=no list=route-aws@ap

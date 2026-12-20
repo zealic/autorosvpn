@@ -8918,6 +8918,7 @@ add address=78.14.0.0/15 disabled=no list=route-aws
 add address=78.14.116.0/23 disabled=no list=route-aws
 add address=78.14.149.0/25 disabled=no list=route-aws
 add address=78.14.176.0/22 disabled=no list=route-aws
+add address=78.15.26.0/23 disabled=no list=route-aws
 add address=79.125.0.0/17 disabled=no list=route-aws
 add address=79.125.0.0/17 disabled=no list=route-aws
 add address=80.126.0.0/24 disabled=no list=route-aws
@@ -10615,6 +10616,7 @@ add address=180.163.57.128/26 disabled=no list=route-aws
 add address=180.163.57.128/26 disabled=no list=route-aws
 add address=182.24.0.0/14 disabled=no list=route-aws
 add address=182.24.0.0/14 disabled=no list=route-aws
+add address=182.24.66.0/23 disabled=no list=route-aws
 add address=182.28.0.0/16 disabled=no list=route-aws
 add address=182.29.0.0/16 disabled=no list=route-aws
 add address=182.30.0.0/16 disabled=no list=route-aws
