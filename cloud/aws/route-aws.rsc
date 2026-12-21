@@ -5590,6 +5590,7 @@ add address=43.210.10.0/23 disabled=no list=route-aws
 add address=43.210.12.0/23 disabled=no list=route-aws
 add address=43.210.244.128/25 disabled=no list=route-aws
 add address=43.211.44.0/22 disabled=no list=route-aws
+add address=43.211.168.0/23 disabled=no list=route-aws
 add address=43.212.0.0/15 disabled=no list=route-aws
 add address=43.212.0.0/15 disabled=no list=route-aws
 add address=43.212.16.0/24 disabled=no list=route-aws
