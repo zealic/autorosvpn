@@ -210,6 +210,8 @@ add address=99.83.128.0/17 disabled=no list=route-aws@global
 add address=99.84.0.0/16 disabled=no list=route-aws@global
 add address=99.86.0.0/16 disabled=no list=route-aws@global
 add address=99.181.64.0/18 disabled=no list=route-aws@global
+add address=103.14.4.0/24 disabled=no list=route-aws@global
+add address=103.14.5.0/24 disabled=no list=route-aws@global
 add address=103.53.48.0/22 disabled=no list=route-aws@global
 add address=108.138.0.0/15 disabled=no list=route-aws@global
 add address=108.156.0.0/14 disabled=no list=route-aws@global
