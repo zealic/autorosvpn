@@ -217,6 +217,7 @@ add address=16.12.24.0/21 disabled=no list=route-aws@eu-central-1
 add address=16.12.32.0/22 disabled=no list=route-aws@eu-central-1
 add address=16.15.20.0/22 disabled=no list=route-aws@eu-central-1
 add address=16.214.28.0/22 disabled=no list=route-aws@eu-central-1
+add address=16.214.60.0/22 disabled=no list=route-aws@eu-central-1
 add address=18.89.0.0/18 disabled=no list=route-aws@eu-central-1
 add address=18.96.32.0/19 disabled=no list=route-aws@eu-central-1
 add address=18.96.39.128/25 disabled=no list=route-aws@eu-central-1

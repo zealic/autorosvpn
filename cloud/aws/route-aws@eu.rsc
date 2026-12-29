@@ -709,6 +709,8 @@ add address=16.214.16.0/22 disabled=no list=route-aws@eu
 add address=16.214.20.0/22 disabled=no list=route-aws@eu
 add address=16.214.24.0/22 disabled=no list=route-aws@eu
 add address=16.214.28.0/22 disabled=no list=route-aws@eu
+add address=16.214.60.0/22 disabled=no list=route-aws@eu
+add address=16.214.64.0/22 disabled=no list=route-aws@eu
 add address=18.89.0.0/18 disabled=no list=route-aws@eu
 add address=18.96.32.0/19 disabled=no list=route-aws@eu
 add address=18.96.39.128/25 disabled=no list=route-aws@eu
