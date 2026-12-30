@@ -138,6 +138,7 @@ add address=2606:7b40:1000:6200::/60 disabled=no list=route-aws@us-east-2
 add address=2606:7b40:1000:6220::/60 disabled=no list=route-aws@us-east-2
 add address=2606:7b40:1000:6240::/60 disabled=no list=route-aws@us-east-2
 add address=2606:7b40:1000:6280::/60 disabled=no list=route-aws@us-east-2
+add address=2606:8140:600::/40 disabled=no list=route-aws@us-east-2
 add address=2606:f40:800::/40 disabled=no list=route-aws@us-east-2
 add address=2606:f40:ffe0::/48 disabled=no list=route-aws@us-east-2
 add address=2620:107:4000:9::/64 disabled=no list=route-aws@us-east-2
