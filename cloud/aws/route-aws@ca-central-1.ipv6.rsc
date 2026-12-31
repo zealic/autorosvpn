@@ -98,6 +98,7 @@ add address=2600:f0f2:7104::/48 disabled=no list=route-aws@ca-central-1
 add address=2600:f0f3:f010:2f00::/56 disabled=no list=route-aws@ca-central-1
 add address=2600:f0fb:f108::/48 disabled=no list=route-aws@ca-central-1
 add address=2605:b140:9804::/48 disabled=no list=route-aws@ca-central-1
+add address=2606:7b40:1a4e:320::/60 disabled=no list=route-aws@ca-central-1
 add address=2606:7b40:1a4e:340::/60 disabled=no list=route-aws@ca-central-1
 add address=2606:7b40:1a4e::/60 disabled=no list=route-aws@ca-central-1
 add address=2606:7b40:1b0e:100::/56 disabled=no list=route-aws@ca-central-1

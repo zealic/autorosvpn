@@ -401,6 +401,7 @@ add address=2606:7b40:1a3f:4000::/60 disabled=no list=route-aws@us-east
 add address=2606:7b40:1a3f:4200::/60 disabled=no list=route-aws@us-east
 add address=2606:7b40:1a3f:4240::/60 disabled=no list=route-aws@us-east
 add address=2606:7b40:1a3f:4320::/60 disabled=no list=route-aws@us-east
+add address=2606:7b40:1a4f:320::/60 disabled=no list=route-aws@us-east
 add address=2606:7b40:1a4f:340::/60 disabled=no list=route-aws@us-east
 add address=2606:7b40:1a4f:4000::/60 disabled=no list=route-aws@us-east
 add address=2606:7b40:1a4f:4200::/60 disabled=no list=route-aws@us-east

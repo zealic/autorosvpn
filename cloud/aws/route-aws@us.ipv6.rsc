@@ -827,6 +827,7 @@ add address=2606:7b40:1a3f:c310::/60 disabled=no list=route-aws@us
 add address=2606:7b40:1a3f:c320::/60 disabled=no list=route-aws@us
 add address=2606:7b40:1a3f:c330::/60 disabled=no list=route-aws@us
 add address=2606:7b40:1a3f:c340::/60 disabled=no list=route-aws@us
+add address=2606:7b40:1a4f:320::/60 disabled=no list=route-aws@us
 add address=2606:7b40:1a4f:340::/60 disabled=no list=route-aws@us
 add address=2606:7b40:1a4f:4000::/60 disabled=no list=route-aws@us
 add address=2606:7b40:1a4f:4200::/60 disabled=no list=route-aws@us
@@ -834,6 +835,7 @@ add address=2606:7b40:1a4f:4240::/60 disabled=no list=route-aws@us
 add address=2606:7b40:1a4f:4320::/60 disabled=no list=route-aws@us
 add address=2606:7b40:1a4f:4340::/60 disabled=no list=route-aws@us
 add address=2606:7b40:1a4f:8000::/60 disabled=no list=route-aws@us
+add address=2606:7b40:1a4f:8320::/60 disabled=no list=route-aws@us
 add address=2606:7b40:1a4f::/60 disabled=no list=route-aws@us
 add address=2606:7b40:1a4f:c000::/60 disabled=no list=route-aws@us
 add address=2606:7b40:1a4f:c200::/60 disabled=no list=route-aws@us

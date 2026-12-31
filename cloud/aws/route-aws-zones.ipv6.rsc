@@ -383,7 +383,9 @@ add address=2605:b140:9a01::/48 disabled=no list=route-aws@ap-northeast
 add address=2605:b140:9a02::/48 disabled=no list=route-aws@ap-northeast
 add address=2605:b140:9a03::/48 disabled=no list=route-aws@ap-northeast
 add address=2606:7b40:1a45:c000::/60 disabled=no list=route-aws@ap-northeast
+add address=2606:7b40:1a45:c320::/60 disabled=no list=route-aws@ap-northeast
 add address=2606:7b40:1a45:c340::/60 disabled=no list=route-aws@ap-northeast
+add address=2606:7b40:1a46:4320::/60 disabled=no list=route-aws@ap-northeast
 add address=2606:7b40:1a46:4340::/60 disabled=no list=route-aws@ap-northeast
 add address=2606:7b40:1b05:c000::/56 disabled=no list=route-aws@ap-northeast
 add address=2606:7b40:1b05:c100::/56 disabled=no list=route-aws@ap-northeast
@@ -520,6 +522,7 @@ add address=2600:f0fb:f10b::/48 disabled=no list=route-aws@ap-south
 add address=2600:f0fb:f10d::/48 disabled=no list=route-aws@ap-south
 add address=2605:b140:9a00::/48 disabled=no list=route-aws@ap-south
 add address=2606:7b40:1a46:8000::/60 disabled=no list=route-aws@ap-south
+add address=2606:7b40:1a46:8320::/60 disabled=no list=route-aws@ap-south
 add address=2606:7b40:1a46:c000::/60 disabled=no list=route-aws@ap-south
 add address=2606:7b40:1b06:8000::/56 disabled=no list=route-aws@ap-south
 add address=2606:7b40:1b06:8100::/56 disabled=no list=route-aws@ap-south
@@ -960,6 +963,7 @@ add address=2600:f0fb:f105::/48 disabled=no list=route-aws@ap-southeast
 add address=2605:b140:9a04::/48 disabled=no list=route-aws@ap-southeast
 add address=2605:b140:9a05::/48 disabled=no list=route-aws@ap-southeast
 add address=2606:7b40:1a47:4000::/60 disabled=no list=route-aws@ap-southeast
+add address=2606:7b40:1a47:4320::/60 disabled=no list=route-aws@ap-southeast
 add address=2606:7b40:1a47:4340::/60 disabled=no list=route-aws@ap-southeast
 add address=2606:7b40:1a47:c000::/60 disabled=no list=route-aws@ap-southeast
 add address=2606:7b40:1b05:4000::/56 disabled=no list=route-aws@ap-southeast
@@ -1086,6 +1090,7 @@ add address=2600:f0f2:7104::/48 disabled=no list=route-aws@ca-central
 add address=2600:f0f3:f010:2f00::/56 disabled=no list=route-aws@ca-central
 add address=2600:f0fb:f108::/48 disabled=no list=route-aws@ca-central
 add address=2605:b140:9804::/48 disabled=no list=route-aws@ca-central
+add address=2606:7b40:1a4e:320::/60 disabled=no list=route-aws@ca-central
 add address=2606:7b40:1a4e:340::/60 disabled=no list=route-aws@ca-central
 add address=2606:7b40:1a4e::/60 disabled=no list=route-aws@ca-central
 add address=2606:7b40:1b0e:100::/56 disabled=no list=route-aws@ca-central
@@ -1474,6 +1479,8 @@ add address=2605:b140:9900::/48 disabled=no list=route-aws@eu-central
 add address=2606:7b40:1a2c:330::/60 disabled=no list=route-aws@eu-central
 add address=2606:7b40:1a2c::/60 disabled=no list=route-aws@eu-central
 add address=2606:7b40:1a3c:330::/60 disabled=no list=route-aws@eu-central
+add address=2606:7b40:1a4c:200::/60 disabled=no list=route-aws@eu-central
+add address=2606:7b40:1a4c:320::/60 disabled=no list=route-aws@eu-central
 add address=2606:7b40:1a4c:330::/60 disabled=no list=route-aws@eu-central
 add address=2606:7b40:1a4c:340::/60 disabled=no list=route-aws@eu-central
 add address=2606:7b40:1a4c::/60 disabled=no list=route-aws@eu-central
@@ -1951,10 +1958,13 @@ add address=2605:b140:9901::/48 disabled=no list=route-aws@eu-west
 add address=2605:b140:9902::/48 disabled=no list=route-aws@eu-west
 add address=2605:b140:9904::/48 disabled=no list=route-aws@eu-west
 add address=2606:7b40:1a4d:4000::/60 disabled=no list=route-aws@eu-west
+add address=2606:7b40:1a4d:4320::/60 disabled=no list=route-aws@eu-west
 add address=2606:7b40:1a4d:4340::/60 disabled=no list=route-aws@eu-west
 add address=2606:7b40:1a4d:8000::/60 disabled=no list=route-aws@eu-west
+add address=2606:7b40:1a4d:8320::/60 disabled=no list=route-aws@eu-west
 add address=2606:7b40:1a4d:8340::/60 disabled=no list=route-aws@eu-west
 add address=2606:7b40:1a4d:c000::/60 disabled=no list=route-aws@eu-west
+add address=2606:7b40:1a4d:c320::/60 disabled=no list=route-aws@eu-west
 add address=2606:7b40:1a4d:c340::/60 disabled=no list=route-aws@eu-west
 add address=2606:7b40:1b0c:4100::/56 disabled=no list=route-aws@eu-west
 add address=2606:7b40:1b0d:4000::/56 disabled=no list=route-aws@eu-west
@@ -2466,6 +2476,7 @@ add address=2600:f0f0:e17::/48 disabled=no list=route-aws@sa-east
 add address=2600:f0f1:81::/48 disabled=no list=route-aws@sa-east
 add address=2600:f0f1:4240::/42 disabled=no list=route-aws@sa-east
 add address=2600:f0f3:f010:1700::/56 disabled=no list=route-aws@sa-east
+add address=2606:7b40:1a49:320::/60 disabled=no list=route-aws@sa-east
 add address=2606:7b40:1a49:340::/60 disabled=no list=route-aws@sa-east
 add address=2606:7b40:1a49::/60 disabled=no list=route-aws@sa-east
 add address=2606:7b40:1b09:100::/56 disabled=no list=route-aws@sa-east
@@ -2921,6 +2932,7 @@ add address=2606:7b40:1a3f:4000::/60 disabled=no list=route-aws@us-east
 add address=2606:7b40:1a3f:4200::/60 disabled=no list=route-aws@us-east
 add address=2606:7b40:1a3f:4240::/60 disabled=no list=route-aws@us-east
 add address=2606:7b40:1a3f:4320::/60 disabled=no list=route-aws@us-east
+add address=2606:7b40:1a4f:320::/60 disabled=no list=route-aws@us-east
 add address=2606:7b40:1a4f:340::/60 disabled=no list=route-aws@us-east
 add address=2606:7b40:1a4f:4000::/60 disabled=no list=route-aws@us-east
 add address=2606:7b40:1a4f:4200::/60 disabled=no list=route-aws@us-east
@@ -3453,6 +3465,7 @@ add address=2606:7b40:1a3f:c320::/60 disabled=no list=route-aws@us-west
 add address=2606:7b40:1a3f:c330::/60 disabled=no list=route-aws@us-west
 add address=2606:7b40:1a3f:c340::/60 disabled=no list=route-aws@us-west
 add address=2606:7b40:1a4f:8000::/60 disabled=no list=route-aws@us-west
+add address=2606:7b40:1a4f:8320::/60 disabled=no list=route-aws@us-west
 add address=2606:7b40:1a4f:c000::/60 disabled=no list=route-aws@us-west
 add address=2606:7b40:1a4f:c200::/60 disabled=no list=route-aws@us-west
 add address=2606:7b40:1a4f:c240::/60 disabled=no list=route-aws@us-west
