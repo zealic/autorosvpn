@@ -8789,6 +8789,8 @@ add address=69.107.13.192/29 disabled=no list=route-aws
 add address=69.107.13.200/29 disabled=no list=route-aws
 add address=69.107.13.208/29 disabled=no list=route-aws
 add address=69.107.13.216/29 disabled=no list=route-aws
+add address=69.107.13.224/29 disabled=no list=route-aws
+add address=69.107.13.232/29 disabled=no list=route-aws
 add address=69.230.192.0/18 disabled=no list=route-aws
 add address=69.230.192.0/18 disabled=no list=route-aws
 add address=69.230.219.0/24 disabled=no list=route-aws

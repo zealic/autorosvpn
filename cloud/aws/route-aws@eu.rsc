@@ -1556,6 +1556,8 @@ add address=69.107.13.192/29 disabled=no list=route-aws@eu
 add address=69.107.13.200/29 disabled=no list=route-aws@eu
 add address=69.107.13.208/29 disabled=no list=route-aws@eu
 add address=69.107.13.216/29 disabled=no list=route-aws@eu
+add address=69.107.13.224/29 disabled=no list=route-aws@eu
+add address=69.107.13.232/29 disabled=no list=route-aws@eu
 add address=70.232.96.0/20 disabled=no list=route-aws@eu
 add address=70.232.112.0/21 disabled=no list=route-aws@eu
 add address=70.232.120.0/22 disabled=no list=route-aws@eu

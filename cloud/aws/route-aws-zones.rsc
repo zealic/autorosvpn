@@ -4241,6 +4241,8 @@ add address=69.107.13.128/29 disabled=no list=route-aws@eu-west
 add address=69.107.13.136/29 disabled=no list=route-aws@eu-west
 add address=69.107.13.208/29 disabled=no list=route-aws@eu-west
 add address=69.107.13.216/29 disabled=no list=route-aws@eu-west
+add address=69.107.13.224/29 disabled=no list=route-aws@eu-west
+add address=69.107.13.232/29 disabled=no list=route-aws@eu-west
 add address=70.232.124.0/22 disabled=no list=route-aws@eu-west
 add address=79.125.0.0/17 disabled=no list=route-aws@eu-west
 add address=87.238.80.0/21 disabled=no list=route-aws@eu-west
